@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live TV</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#8b949e; --accent:#f0b429; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--bg); color:var(--text); font-family:"Samsung One","Segoe UI",Roboto,sans-serif; }
+  header { display:flex; align-items:baseline; gap:24px; padding:28px 48px 8px; }
+  h1 { margin:0; font-size:40px; font-weight:700; }
+  #hint { color:var(--dim); font-size:20px; }
+  #langs, #tabs { display:flex; gap:12px; padding:8px 48px; flex-wrap:wrap; }
+  #tabs { padding-bottom:16px; }
+  .lang { padding:12px 30px; border-radius:12px; background:var(--card); border:2px solid var(--line); font-size:26px; font-weight:600; color:var(--dim); }
+  .lang.active { color:var(--bg); background:var(--accent); border-color:var(--accent); }
+  .lang:focus, .lang:hover { outline:3px solid var(--text); }
+  button { font:inherit; color:inherit; cursor:pointer; }
+  .tab { padding:10px 22px; border-radius:999px; background:var(--card); border:2px solid var(--line); font-size:22px; color:var(--dim); }
+  .tab.active { color:var(--bg); background:var(--text); border-color:var(--text); }
+  #grid { display:grid; grid-template-columns:repeat(6,1fr); gap:20px; padding:8px 48px 48px; }
+  .ch { background:var(--card); border:3px solid var(--line); border-radius:14px; padding:14px; display:flex; flex-direction:column; align-items:center; gap:10px; height:200px; }
+  .ch img { width:100%; height:110px; object-fit:contain; pointer-events:none; }
+  .ch .ph { width:100%; height:110px; display:flex; align-items:center; justify-content:center; font-size:44px; font-weight:700; color:var(--dim); }
+  .ch .nm { font-size:20px; text-align:center; line-height:1.2; max-height:2.4em; overflow:hidden; }
+  .tab:focus, .tab:hover, .tab.focus { border-color:var(--accent); outline:3px solid var(--accent); }
+  .ch:focus, .ch:hover, .ch.focus { border-color:var(--accent); outline:none; transform:scale(1.06); background:#1f2630; }
+  #player { position:fixed; inset:0; background:#000; display:none; }
+  #player.on { display:block; }
+  video { width:100%; height:100%; background:#000; }
+  #osd { position:absolute; left:48px; top:40px; padding:16px 28px; background:rgba(0,0,0,.7); border-radius:12px; font-size:30px; transition:opacity .4s; }
+  #osd small { display:block; font-size:18px; color:var(--dim); margin-top:4px; }
+  #msg { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:30px; color:var(--dim); pointer-events:none; text-align:center; padding:0 10%; }
+  #ctrl { position:absolute; left:0; right:0; bottom:40px; display:flex; justify-content:center; gap:24px; transition:opacity .4s; }
+  #ctrl button { padding:16px 36px; font-size:26px; border-radius:12px; border:3px solid #555; background:rgba(20,20,20,.85); }
+  #ctrl button:focus, #ctrl button:hover { border-color:var(--accent); outline:none; background:rgba(60,50,10,.9); }
+  #player.idle #ctrl, #player.idle #osd { opacity:0; }
+</style>
+</head>
+<body>
+<header><h1>Live TV</h1><span id="hint">Select a channel and press OK · Back returns to this list</span></header>
+<div id="langs"></div>
+<div id="tabs"></div>
+<div id="grid"></div>
+<div id="player">
+  <video id="v" autoplay playsinline></video>
+  <div id="msg"></div>
+  <div id="osd"></div>
+  <div id="ctrl"><button id="bPrev">◀ Previous</button><button id="bBack">✕ Channel list</button><button id="bNext">Next ▶</button></div>
+</div>
+<script>
+const ORDER = ["All","News","Entertainment","Movies","Music","Kids","Religious","Business","Sports","Documentary","Education","Lifestyle","Culture","General","Other"];
+const LANGS = ["Malayalam","Tamil","Hindi","English"];
+let langs = [], lang = 0;
+let all = [], list = [], tabs = [], tab = 0, playing = -1, hls = null, osdTimer = null, stallTimer = null, idleTimer = null;
+const $ = id => document.getElementById(id);
+const clean = n => n.replace(/\s*\(\d+[pi]\)/g, "").replace(/\s*\[[^\]]*\]/g, "").trim();
+const esc = s => s.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+
+
+fetch("channels.json").then(r => r.json()).then(data => {
+  if (location.protocol === "https:") data = data.filter(c => c.url.startsWith("https:"));
+  all = data.map(c => ({...c, lang: c.lang || "Malayalam", title: clean(c.name), group: c.group === "Undefined" ? "Other" : c.group, part: /Not 24\/7/.test(c.name)}));
+  const rank = g => { const i = ORDER.indexOf(g); return i < 0 ? 99 : i; };
+  all.sort((a, b) => rank(a.group) - rank(b.group) || (a.rank ?? 99) - (b.rank ?? 99) || a.title.localeCompare(b.title));
+  langs = LANGS.filter(l => all.some(c => c.lang === l));
+  const saved = JSON.parse(localStorage.getItem("mtv") || "{}");
+  lang = Math.max(0, langs.indexOf(saved.lang || "Malayalam"));
+  renderLangs(); buildTabs(saved.tab); renderGrid();
+  const i = list.findIndex(c => c.url === saved.url);
+  const el = $("grid").children[Math.max(0, i)]; if (el) el.focus();
+});
+
+function renderLangs() {
+  $("langs").innerHTML = langs.map((l, i) => `<button class="lang${i === lang ? " active" : ""}" data-i="${i}">${l}</button>`).join("");
+}
+function buildTabs(want) {
+  const groups = new Set(all.filter(c => c.lang === langs[lang]).map(c => c.group));
+  tabs = ORDER.filter(g => g === "All" || groups.has(g));
+  tab = Math.max(0, tabs.indexOf(want || "All"));
+  renderTabs();
+}
+$("langs").addEventListener("click", e => {
+  const b = e.target.closest(".lang"); if (!b) return;
+  lang = +b.dataset.i; renderLangs(); buildTabs(); renderGrid(); $("langs").children[lang].focus();
+});
+function renderTabs() {
+  $("tabs").innerHTML = tabs.map((t, i) => `<button class="tab${i === tab ? " active" : ""}" data-i="${i}">${t}</button>`).join("");
+}
+function renderGrid() {
+  const g = tabs[tab];
+  const mine = all.filter(c => c.lang === langs[lang]);
+  list = g === "All" ? mine : mine.filter(c => c.group === g);
+  $("grid").innerHTML = list.map((c, i) => `<button class="ch" data-i="${i}">${c.logo ? `<img src="${esc(c.logo)}" loading="lazy" alt="" onerror="this.outerHTML='<div class=ph>${esc(c.title[0])}</div>'">` : `<div class="ph">${esc(c.title[0])}</div>`}<div class="nm">${esc(c.title)}</div></button>`).join("");
+}
+$("tabs").addEventListener("click", e => {
+  const b = e.target.closest(".tab"); if (!b) return;
+  tab = +b.dataset.i; renderTabs(); renderGrid(); $("tabs").children[tab].focus();
+});
+$("grid").addEventListener("click", e => { const b = e.target.closest(".ch"); if (b) play(+b.dataset.i); });
+$("bPrev").addEventListener("click", () => play(playing - 1));
+$("bNext").addEventListener("click", () => play(playing + 1));
+$("bBack").addEventListener("click", () => history.back());
+
+function wake() {
+  $("player").classList.remove("idle"); clearTimeout(idleTimer);
+  idleTimer = setTimeout(() => $("player").classList.add("idle"), 5000);
+}
+function osd(c, i) {
+  $("osd").innerHTML = `${i + 1}. ${esc(c.title)}<small>${c.lang} · ${c.group}${c.part ? " · not 24/7" : ""}</small>`;
+  wake();
+}
+function play(i) {
+  i = (i + list.length) % list.length; playing = i;
+  const c = list[i], v = $("v");
+  localStorage.setItem("mtv", JSON.stringify({lang: langs[lang], tab: tabs[tab], url: c.url}));
+  if (!$("player").classList.contains("on")) { $("player").classList.add("on"); history.pushState({p: 1}, ""); }
+  $("msg").textContent = "Loading…"; osd(c, i);
+  $("bNext").focus();
+  if (hls) { hls.destroy(); hls = null; }
+  clearTimeout(stallTimer);
+  stallTimer = setTimeout(() => { if (v.readyState < 3) $("msg").textContent = "This channel isn't responding. Choose Next or Previous."; }, 15000);
+  if (window.Hls && Hls.isSupported()) {
+    hls = new Hls({maxBufferLength: 20});
+    let fixes = 0;
+    hls.on(Hls.Events.ERROR, (e, d) => {
+      if (!d.fatal) return;
+      if (d.type === Hls.ErrorTypes.MEDIA_ERROR && fixes < 2) { fixes++; hls.recoverMediaError(); return; }
+      if (d.type === Hls.ErrorTypes.NETWORK_ERROR && fixes < 2) { fixes++; hls.startLoad(); return; }
+      $("msg").textContent = "This channel isn't available right now. Choose Next or Previous.";
+    });
+    hls.loadSource(c.url); hls.attachMedia(v);
+  } else { v.src = c.url; }
+  v.play().catch(() => {});
+}
+function stop() {
+  if (hls) { hls.destroy(); hls = null; }
+  const v = $("v"); v.pause(); v.removeAttribute("src"); v.load();
+  clearTimeout(stallTimer);
+  $("player").classList.remove("on");
+  const el = $("grid").children[playing]; playing = -1;
+  if (el) { el.focus(); el.scrollIntoView({block: "center"}); }
+}
+$("v").addEventListener("playing", () => { $("msg").textContent = ""; clearTimeout(stallTimer); });
+window.addEventListener("popstate", () => { if (playing >= 0) stop(); });
+["mousemove", "keydown", "click"].forEach(ev => document.addEventListener(ev, () => { if (playing >= 0) wake(); }));
+
+// Channel up/down keys while watching (if the TV passes them to the page)
+document.addEventListener("keydown", e => {
+  if (playing < 0) return;
+  if (e.keyCode === 427) { play(playing + 1); e.preventDefault(); }
+  else if (e.keyCode === 428) { play(playing - 1); e.preventDefault(); }
+});
+</script>
+</body>
+</html>

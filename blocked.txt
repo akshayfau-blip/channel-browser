@@ -1,0 +1,26 @@
+# Streams that respond but failed real playback tests. The daily update skips these.
+https://fta.ektv.in/live/697/master.m3u8
+https://live.skystream.in/live/citykannurcity/index.m3u8
+https://fta.ektv.in/live/680/master.m3u8
+https://live.skystream.in/live/drishyakarunagapally/index.m3u8
+https://fta.ektv.in/live/704/master.m3u8
+https://fta.ektv.in/live/700/master.m3u8
+https://live.skystream.in/live/kasaragodvsn/index.m3u8
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
+https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
+https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
+https://live.skystream.in/live/southvsnklm/index.m3u8
+https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8
+https://live.skystream.in/live/vbcthdpza/index.m3u8
+https://fta.ektv.in/live/228/master.m3u8
+https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
+https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
+https://fta.ektv.in/live/158/master.m3u8
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+https://bloomberg.com/media-manifest/streams/asia.m3u8
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
