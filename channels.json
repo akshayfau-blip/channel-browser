@@ -1,12 +1,5 @@
 [
  {
-  "name": "24 News (576p)",
-  "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
-  "group": "News",
-  "lang": "Malayalam",
-  "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8"
- },
- {
   "name": "Amrita TV (720p)",
   "logo": "https://i.imgur.com/WdSjlPl.png",
   "group": "Entertainment",
@@ -75,13 +68,6 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://cdn.pishow.tv/ott/live/1453/master.m3u8"
- },
- {
-  "name": "Drishya TV (576p)",
-  "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/drishya5060/index.m3u8"
  },
  {
   "name": "Flowers TV USA (396p)",
@@ -161,20 +147,6 @@
   "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8"
  },
  {
-  "name": "KCN Kasargod (576p)",
-  "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
- },
- {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
- },
- {
   "name": "Kerala Vision (576p)",
   "logo": "https://i.imgur.com/SWNjyyp.png",
   "group": "Entertainment",
@@ -231,20 +203,6 @@
   "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8"
  },
  {
-  "name": "Nattuvartha (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
- },
- {
-  "name": "New Vision HD (576p)",
-  "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/newvision2924/index.m3u8"
- },
- {
   "name": "News18 Kerala (1080p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png",
   "group": "News",
@@ -257,13 +215,6 @@
   "group": "News",
   "lang": "Malayalam",
   "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8"
- },
- {
-  "name": "NTV UAE HD (720p)",
-  "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
  },
  {
   "name": "Potta-Divine TV USA (480p)",
@@ -409,14 +360,6 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
- },
- {
-  "name": "Suriyan TV (576p)",
-  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
-  "group": "Movies",
-  "lang": "Tamil",
-  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
-  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
@@ -1009,14 +952,6 @@
   "lang": "English",
   "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
   "rank": 1
- },
- {
-  "name": "Cartoon Network Asia HD (720p)",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-  "group": "Kids",
-  "lang": "English",
-  "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
-  "rank": 5
  },
  {
   "name": "Mr Bean Animated (1080p)",
