@@ -1,5 +1,12 @@
 [
  {
+  "name": "24 News (576p)",
+  "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
+  "group": "News",
+  "lang": "Malayalam",
+  "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8"
+ },
+ {
   "name": "Amrita TV (720p)",
   "logo": "https://i.imgur.com/WdSjlPl.png",
   "group": "Entertainment",
@@ -56,6 +63,13 @@
   "url": "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8"
  },
  {
+  "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+  "logo": "https://i.ibb.co/ndPywxZ/cctv-logo.jpg",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8"
+ },
+ {
   "name": "City Channel HD (1080p)",
   "logo": "https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs",
   "group": "Entertainment",
@@ -68,6 +82,13 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://cdn.pishow.tv/ott/live/1453/master.m3u8"
+ },
+ {
+  "name": "Drishya TV (576p)",
+  "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/drishya5060/index.m3u8"
  },
  {
   "name": "Flowers TV USA (396p)",
@@ -84,32 +105,11 @@
   "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8"
  },
  {
-  "name": "Harvest TV Keralam (720p)",
-  "logo": "https://i.imgur.com/1DyPuIt.png",
-  "group": "Religious",
-  "lang": "Malayalam",
-  "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8"
- },
- {
-  "name": "Janam TV (576p)",
-  "logo": "https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540",
-  "group": "News",
-  "lang": "Malayalam",
-  "url": "https://mumt03.tangotv.in/Dsly5z3HJANAMTV/index.m3u8"
- },
- {
   "name": "Jeevan TV (576p)",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png",
   "group": "General",
   "lang": "Malayalam",
   "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8"
- },
- {
-  "name": "Kairali Arabia (576p)",
-  "logo": "https://i.imgur.com/BBEfplL.png",
-  "group": "General",
-  "lang": "Malayalam",
-  "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8"
  },
  {
   "name": "Kairali News (720p)",
@@ -145,6 +145,20 @@
   "group": "Lifestyle",
   "lang": "Malayalam",
   "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8"
+ },
+ {
+  "name": "KCN Kasargod (576p)",
+  "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
+ },
+ {
+  "name": "Kerala Today TV (1080p)",
+  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
  },
  {
   "name": "Kerala Vision (576p)",
@@ -203,6 +217,20 @@
   "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8"
  },
  {
+  "name": "Nattuvartha (1080p)",
+  "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
+ },
+ {
+  "name": "New Vision HD (576p)",
+  "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/newvision2924/index.m3u8"
+ },
+ {
   "name": "News18 Kerala (1080p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png",
   "group": "News",
@@ -215,6 +243,20 @@
   "group": "News",
   "lang": "Malayalam",
   "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8"
+ },
+ {
+  "name": "NM Media Channel HD (1080p) [Not 24/7]",
+  "logo": "https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/newmedia2924/index.m3u8"
+ },
+ {
+  "name": "NTV UAE HD (720p)",
+  "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
  },
  {
   "name": "Potta-Divine TV USA (480p)",
@@ -252,6 +294,13 @@
   "url": "https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8"
  },
  {
+  "name": "Real News Kerala (1080p) [Not 24/7]",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Real_News_Kerala.png",
+  "group": "News",
+  "lang": "Malayalam",
+  "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8"
+ },
+ {
   "name": "Reporter TV (576p)",
   "logo": "https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png?lock=720x540",
   "group": "News",
@@ -285,13 +334,6 @@
   "group": "Undefined",
   "lang": "Malayalam",
   "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8"
- },
- {
-  "name": "Sun Surya HD (1080p)",
-  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Surya_HD.png",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8"
  },
  {
   "name": "UTV HD 24x7 (1080i)",
@@ -354,12 +396,28 @@
   "rank": 3
  },
  {
+  "name": "DD Tamil HD (1080p)",
+  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png",
+  "group": "Entertainment",
+  "lang": "Tamil",
+  "url": "https://cdn.pishow.tv/ott/live/1737/master.m3u8",
+  "rank": 5
+ },
+ {
   "name": "Raj Digital Plus (1080p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png",
   "group": "Movies",
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Suriyan TV (576p)",
+  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+  "group": "Movies",
+  "lang": "Tamil",
+  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
@@ -400,14 +458,6 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
   "rank": 2
- },
- {
-  "name": "Chithiram (576p)",
-  "logo": "https://i.imgur.com/xv9cWSh.png",
-  "group": "Kids",
-  "lang": "Tamil",
-  "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
-  "rank": 0
  },
  {
   "name": "WOW Kidz Tamil (720p)",
@@ -514,12 +564,12 @@
   "rank": 3
  },
  {
-  "name": "Zee Cine Classic (1080p)",
-  "logo": "https://i.imgur.com/QCRhS1n.png",
+  "name": "Shemaroo Josh (576p)",
+  "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",
   "group": "Movies",
   "lang": "Hindi",
-  "url": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8",
-  "rank": 4
+  "url": "https://cdn.pishow.tv/ott/live/337/master.m3u8",
+  "rank": 5
  },
  {
   "name": "9XM (1080p)",
@@ -642,14 +692,6 @@
   "rank": 1
  },
  {
-  "name": "Times Now (720p) [Geo-blocked]",
-  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW/images/LOGO_HD/image.png",
-  "group": "News",
-  "lang": "English",
-  "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8",
-  "rank": 2
- },
- {
   "name": "Mirror Now (720p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png",
   "group": "News",
@@ -706,6 +748,30 @@
   "rank": 11
  },
  {
+  "name": "CNA (Singapore) (1080p) [Geo-blocked]",
+  "logo": "https://i.imgur.com/awIDugE.png",
+  "group": "News",
+  "lang": "English",
+  "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+  "rank": 12
+ },
+ {
+  "name": "NBC News NOW (1080p)",
+  "logo": "https://i.imgur.com/JZt2qh5.png",
+  "group": "News",
+  "lang": "English",
+  "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001",
+  "rank": 13
+ },
+ {
+  "name": "TRT World (720p)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+  "group": "News",
+  "lang": "English",
+  "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+  "rank": 17
+ },
+ {
   "name": "CNBC TV18 (1080p)",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png",
   "group": "Business",
@@ -720,14 +786,6 @@
   "lang": "English",
   "url": "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
   "rank": 1
- },
- {
-  "name": "ET Now (720p) [Geo-blocked]",
-  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png",
-  "group": "Business",
-  "lang": "English",
-  "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8",
-  "rank": 2
  },
  {
   "name": "Yahoo! Finance (1080p)",
@@ -776,6 +834,14 @@
   "lang": "English",
   "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8",
   "rank": 10
+ },
+ {
+  "name": "GREAT! movies (1080p)",
+  "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
+  "group": "Movies",
+  "lang": "English",
+  "url": "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
+  "rank": 12
  },
  {
   "name": "Entertainment Tonight (1080p)",
@@ -946,12 +1012,36 @@
   "rank": 11
  },
  {
+  "name": "INWILD (1080p)",
+  "logo": "https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",
+  "group": "Documentary",
+  "lang": "English",
+  "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8",
+  "rank": 12
+ },
+ {
+  "name": "CNA Originals (1080p)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
+  "group": "Documentary",
+  "lang": "English",
+  "url": "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
+  "rank": 13
+ },
+ {
   "name": "Baby Shark TV (1080p)",
   "logo": "https://i.imgur.com/SbBKr8L.png",
   "group": "Kids",
   "lang": "English",
   "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
   "rank": 1
+ },
+ {
+  "name": "Cartoon Network Asia HD (720p)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "group": "Kids",
+  "lang": "English",
+  "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+  "rank": 5
  },
  {
   "name": "Mr Bean Animated (1080p)",
@@ -1120,14 +1210,6 @@
   "lang": "English",
   "url": "https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8",
   "rank": 2
- },
- {
-  "name": "Travelxp HD (1080p) [Geo-blocked]",
-  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
-  "group": "Food & Travel",
-  "lang": "English",
-  "url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8",
-  "rank": 4
  },
  {
   "name": "Gusto TV (1080p)",
