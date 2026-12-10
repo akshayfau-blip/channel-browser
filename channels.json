@@ -84,6 +84,13 @@
   "url": "https://cdn.pishow.tv/ott/live/1453/master.m3u8"
  },
  {
+  "name": "Drishya TV (576p)",
+  "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/drishya5060/index.m3u8"
+ },
+ {
   "name": "Flowers TV USA (396p)",
   "logo": "https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png",
   "group": "Culture",
@@ -154,13 +161,6 @@
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
  },
  {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
- },
- {
   "name": "Kerala Vision (576p)",
   "logo": "https://i.imgur.com/SWNjyyp.png",
   "group": "Entertainment",
@@ -215,13 +215,6 @@
   "group": "Undefined",
   "lang": "Malayalam",
   "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
- },
- {
-  "name": "N Vision (1080p)",
-  "logo": "https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8"
  },
  {
   "name": "Nattuvartha (1080p)",
@@ -635,14 +628,6 @@
   "rank": 2
  },
  {
-  "name": "Aastha HD (720p)",
-  "logo": "https://i.imgur.com/IqgrV92.png",
-  "group": "Religious",
-  "lang": "Hindi",
-  "url": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8",
-  "rank": 0
- },
- {
   "name": "Aastha (576p)",
   "logo": "https://i.imgur.com/IqgrV92.png",
   "group": "Religious",
@@ -681,6 +666,14 @@
   "lang": "Hindi",
   "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Kabaddi 24x7 (720p)",
+  "logo": "https://papaji.freetvindia.com/media/kabaddi_24x7.png",
+  "group": "Sports",
+  "lang": "Hindi",
+  "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
+  "rank": 1
  },
  {
   "name": "NDTV 24x7 (720p)",
