@@ -119,13 +119,6 @@
   "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8"
  },
  {
-  "name": "Kairali News (720p)",
-  "logo": "https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540",
-  "group": "News",
-  "lang": "Malayalam",
-  "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8"
- },
- {
   "name": "Kairali TV (576p)",
   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png",
   "group": "General",
@@ -159,6 +152,13 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
+ },
+ {
+  "name": "Kerala Today TV (1080p)",
+  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
  },
  {
   "name": "Kerala Vision (576p)",
@@ -329,6 +329,13 @@
   "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8"
  },
  {
+  "name": "UTV HD 24x7 (1080i)",
+  "logo": "https://i.ibb.co/BVR60w26/utv-hd-24x7.jpg",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8"
+ },
+ {
   "name": "Wayanad Vision (1080p)",
   "logo": "https://i.imgur.com/yF2C4Dt.png",
   "group": "General",
@@ -478,6 +485,14 @@
   "rank": 0
  },
  {
+  "name": "DD National HD (1080p)",
+  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",
+  "group": "Entertainment",
+  "lang": "Hindi",
+  "url": "https://fta.ektv.in/live/15/master.m3u8",
+  "rank": 1
+ },
+ {
   "name": "Shemaroo TV (720p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_TV/images/LOGO_HD/image.png",
   "group": "Entertainment",
@@ -500,14 +515,6 @@
   "lang": "Hindi",
   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
   "rank": 4
- },
- {
-  "name": "Shemaroo Umang (720p)",
-  "logo": "https://dtil.tmsimg.com/assets/s143779_ld_h15_aa.png?lock=720x540",
-  "group": "Entertainment",
-  "lang": "Hindi",
-  "url": "https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8",
-  "rank": 5
  },
  {
   "name": "Zee Cinema HD (1080p)",
@@ -740,6 +747,14 @@
   "lang": "English",
   "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
   "rank": 17
+ },
+ {
+  "name": "CNBC TV18 (1080p)",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png",
+  "group": "Business",
+  "lang": "English",
+  "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
+  "rank": 0
  },
  {
   "name": "NDTV Profit (1080p)",
@@ -1108,6 +1123,14 @@
   "lang": "English",
   "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
   "rank": 1
+ },
+ {
+  "name": "DD Sports HD (1080p)",
+  "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+  "group": "Sports",
+  "lang": "English",
+  "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+  "rank": 2
  },
  {
   "name": "Cricket Gold (1080p)",
