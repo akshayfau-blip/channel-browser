@@ -119,6 +119,13 @@
   "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8"
  },
  {
+  "name": "Kairali News (720p)",
+  "logo": "https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540",
+  "group": "News",
+  "lang": "Malayalam",
+  "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8"
+ },
+ {
   "name": "Kairali TV (576p)",
   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png",
   "group": "General",
@@ -152,13 +159,6 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
- },
- {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
  },
  {
   "name": "Kerala Vision (576p)",
@@ -208,6 +208,13 @@
   "group": "Undefined",
   "lang": "Malayalam",
   "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
+ },
+ {
+  "name": "N Vision (1080p)",
+  "logo": "https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8"
  },
  {
   "name": "Nattuvartha (1080p)",
@@ -443,14 +450,6 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
   "rank": 2
- },
- {
-  "name": "Chithiram (576p)",
-  "logo": "https://i.imgur.com/xv9cWSh.png",
-  "group": "Kids",
-  "lang": "Tamil",
-  "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
-  "rank": 0
  },
  {
   "name": "Aastha Tamil (480p)",
