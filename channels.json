@@ -140,13 +140,6 @@
   "url": "https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8"
  },
  {
-  "name": "Kannur Vision (1080p)",
-  "logo": "https://i.imgur.com/FCXqPer.png",
-  "group": "News",
-  "lang": "Malayalam",
-  "url": "https://stream.logichost.in/kannurvision/live/playlist.m3u8"
- },
- {
   "name": "Kappa TV (576p)",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png",
   "group": "Lifestyle",
@@ -217,13 +210,6 @@
   "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8"
  },
  {
-  "name": "Nattuvartha (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
- },
- {
   "name": "New Vision HD (576p)",
   "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
   "group": "Entertainment",
@@ -250,13 +236,6 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://live.skystream.in/live/newmedia2924/index.m3u8"
- },
- {
-  "name": "NTV UAE HD (720p)",
-  "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
  },
  {
   "name": "Potta-Divine TV USA (480p)",
@@ -450,6 +429,14 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
   "rank": 2
+ },
+ {
+  "name": "Chithiram (576p)",
+  "logo": "https://i.imgur.com/xv9cWSh.png",
+  "group": "Kids",
+  "lang": "Tamil",
+  "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
+  "rank": 0
  },
  {
   "name": "Aastha Tamil (480p)",
