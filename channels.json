@@ -147,13 +147,6 @@
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
  },
  {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
- },
- {
   "name": "Kerala Vision (576p)",
   "logo": "https://i.imgur.com/SWNjyyp.png",
   "group": "Entertainment",
@@ -1036,6 +1029,14 @@
   "lang": "English",
   "url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8",
   "rank": 10
+ },
+ {
+  "name": "Smurf TV (1080p)",
+  "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
+  "group": "Kids",
+  "lang": "English",
+  "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8",
+  "rank": 11
  },
  {
   "name": "Vevo Pop (1080p)",
