@@ -21,18 +21,18 @@
   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8"
  },
  {
-  "name": "Asianet Cinema (576p)",
-  "logo": "https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png",
-  "group": "Movies",
-  "lang": "Malayalam",
-  "url": "https://b-tr1.planetcast.in/asianet/master.m3u8"
- },
- {
   "name": "Asianet Movies (396p)",
   "logo": "https://i.imgur.com/cps67hs.png",
   "group": "Movies",
   "lang": "Malayalam",
   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+ },
+ {
+  "name": "Asianet News (1080p)",
+  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png",
+  "group": "News",
+  "lang": "Malayalam",
+  "url": "https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8"
  },
  {
   "name": "Big TV 24x7 (1080p)",
@@ -147,13 +147,6 @@
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
  },
  {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
- },
- {
   "name": "Kerala Vision (576p)",
   "logo": "https://i.imgur.com/SWNjyyp.png",
   "group": "Entertainment",
@@ -250,13 +243,6 @@
   "group": "Religious",
   "lang": "Malayalam",
   "url": "https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8"
- },
- {
-  "name": "Powervision TV (720p)",
-  "logo": "https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540",
-  "group": "Religious",
-  "lang": "Malayalam",
-  "url": "https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8"
  },
  {
   "name": "Pravasi Channel (1080p)",
@@ -396,14 +382,6 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
- },
- {
-  "name": "Suriyan TV (576p)",
-  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
-  "group": "Movies",
-  "lang": "Tamil",
-  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
-  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
@@ -558,14 +536,6 @@
   "rank": 5
  },
  {
-  "name": "9XM (1080p)",
-  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
-  "group": "Music",
-  "lang": "Hindi",
-  "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
-  "rank": 0
- },
- {
   "name": "Zoom (India) (720p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",
   "group": "Music",
@@ -718,14 +688,6 @@
   "rank": 10
  },
  {
-  "name": "France 24 English (1080p)",
-  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-  "group": "News",
-  "lang": "English",
-  "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
-  "rank": 11
- },
- {
   "name": "CNA (Singapore) (1080p) [Geo-blocked]",
   "logo": "https://i.imgur.com/awIDugE.png",
   "group": "News",
@@ -742,12 +704,12 @@
   "rank": 13
  },
  {
-  "name": "TRT World (720p)",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+  "name": "Reuters TV (1080p)",
+  "logo": "https://i.imgur.com/6eQ2nCJ.png",
   "group": "News",
   "lang": "English",
-  "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
-  "rank": 17
+  "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8",
+  "rank": 18
  },
  {
   "name": "CNBC TV18 (1080p)",
@@ -814,6 +776,14 @@
   "rank": 10
  },
  {
+  "name": "GREAT! movies (1080p)",
+  "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
+  "group": "Movies",
+  "lang": "English",
+  "url": "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
+  "rank": 12
+ },
+ {
   "name": "Entertainment Tonight (1080p)",
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png",
   "group": "Shows",
@@ -836,6 +806,14 @@
   "lang": "English",
   "url": "https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8",
   "rank": 5
+ },
+ {
+  "name": "Mythbusters (1080p)",
+  "logo": "https://i.imgur.com/wzzjvcH.png",
+  "group": "Shows",
+  "lang": "English",
+  "url": "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8",
+  "rank": 6
  },
  {
   "name": "Fear Factor (1080p)",
@@ -868,6 +846,14 @@
   "lang": "English",
   "url": "https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Mr Bean Live Action (1080p)",
+  "logo": "https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png",
+  "group": "Comedy",
+  "lang": "English",
+  "url": "https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8",
+  "rank": 1
  },
  {
   "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
@@ -910,20 +896,20 @@
   "rank": 0
  },
  {
-  "name": "Love Nature HD (1080p)",
-  "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-  "group": "Documentary",
-  "lang": "English",
-  "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
-  "rank": 1
- },
- {
   "name": "WildEarth (1080p)",
   "logo": "https://i.imgur.com/Vhv5gjN.png",
   "group": "Documentary",
   "lang": "English",
   "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
   "rank": 2
+ },
+ {
+  "name": "MagellanTV Now (1080p)",
+  "logo": "https://i.imgur.com/gEraSp5.png",
+  "group": "Documentary",
+  "lang": "English",
+  "url": "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8",
+  "rank": 6
  },
  {
   "name": "Documentary+ (1080p)",
@@ -940,6 +926,14 @@
   "lang": "English",
   "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8",
   "rank": 8
+ },
+ {
+  "name": "Popular Science (1080p) [Geo-blocked]",
+  "logo": "https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png",
+  "group": "Documentary",
+  "lang": "English",
+  "url": "https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8",
+  "rank": 10
  },
  {
   "name": "WaterBear (1080p)",
@@ -980,6 +974,14 @@
   "lang": "English",
   "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
   "rank": 5
+ },
+ {
+  "name": "Mr Bean Animated (1080p)",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+  "group": "Kids",
+  "lang": "English",
+  "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
+  "rank": 8
  },
  {
   "name": "Super Simple Songs (1080p)",
@@ -1164,5 +1166,13 @@
   "lang": "English",
   "url": "https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8",
   "rank": 7
+ },
+ {
+  "name": "NDTV Good Times (1080p)",
+  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png",
+  "group": "Food & Travel",
+  "lang": "English",
+  "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
+  "rank": 8
  }
 ]
