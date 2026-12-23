@@ -84,6 +84,13 @@
   "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8"
  },
  {
+  "name": "Garshom TV (360p) [Not 24/7]",
+  "logo": "https://i.imgur.com/KnbwUyb.png",
+  "group": "Culture",
+  "lang": "Malayalam",
+  "url": "https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8"
+ },
+ {
   "name": "Harvest TV (720p)",
   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7/images/LOGO_HD/image.png",
   "group": "Religious",
@@ -245,6 +252,13 @@
   "url": "https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8"
  },
  {
+  "name": "Powervision TV (720p)",
+  "logo": "https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540",
+  "group": "Religious",
+  "lang": "Malayalam",
+  "url": "https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8"
+ },
+ {
   "name": "Pravasi Channel (1080p)",
   "logo": "https://i.imgur.com/1dHarb7.png",
   "group": "Undefined",
@@ -382,6 +396,14 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Suriyan TV (576p)",
+  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+  "group": "Movies",
+  "lang": "Tamil",
+  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
@@ -704,6 +726,14 @@
   "rank": 13
  },
  {
+  "name": "TRT World (720p)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+  "group": "News",
+  "lang": "English",
+  "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+  "rank": 17
+ },
+ {
   "name": "Reuters TV (1080p)",
   "logo": "https://i.imgur.com/6eQ2nCJ.png",
   "group": "News",
@@ -894,6 +924,14 @@
   "lang": "English",
   "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Love Nature HD (1080p)",
+  "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+  "group": "Documentary",
+  "lang": "English",
+  "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+  "rank": 1
  },
  {
   "name": "WildEarth (1080p)",
