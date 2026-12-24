@@ -70,13 +70,6 @@
   "url": "https://cdn.pishow.tv/ott/live/1453/master.m3u8"
  },
  {
-  "name": "Drishya TV (576p)",
-  "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/drishya5060/index.m3u8"
- },
- {
   "name": "Flowers TV USA (396p)",
   "logo": "https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png",
   "group": "Culture",
@@ -154,6 +147,13 @@
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
  },
  {
+  "name": "Kerala Today TV (1080p)",
+  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
+ },
+ {
   "name": "Kerala Vision (576p)",
   "logo": "https://i.imgur.com/SWNjyyp.png",
   "group": "Entertainment",
@@ -201,13 +201,6 @@
   "group": "Undefined",
   "lang": "Malayalam",
   "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
- },
- {
-  "name": "Nattuvartha (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
  },
  {
   "name": "New Vision HD (576p)",
@@ -396,14 +389,6 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
- },
- {
-  "name": "Suriyan TV (576p)",
-  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
-  "group": "Movies",
-  "lang": "Tamil",
-  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
-  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
