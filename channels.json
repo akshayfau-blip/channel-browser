@@ -133,6 +133,13 @@
   "url": "https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8"
  },
  {
+  "name": "Kannur Vision (1080p)",
+  "logo": "https://i.imgur.com/FCXqPer.png",
+  "group": "News",
+  "lang": "Malayalam",
+  "url": "https://stream.logichost.in/kannurvision/live/playlist.m3u8"
+ },
+ {
   "name": "Kappa TV (576p)",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png",
   "group": "Lifestyle",
@@ -145,13 +152,6 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8"
- },
- {
-  "name": "Kerala Today TV (1080p)",
-  "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-  "group": "Entertainment",
-  "lang": "Malayalam",
-  "url": "https://live.skystream.in/live/krlatoday/index.m3u8"
  },
  {
   "name": "Kerala Vision (576p)",
@@ -236,6 +236,13 @@
   "group": "Entertainment",
   "lang": "Malayalam",
   "url": "https://live.skystream.in/live/newmedia2924/index.m3u8"
+ },
+ {
+  "name": "NTV UAE HD (720p)",
+  "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+  "group": "Entertainment",
+  "lang": "Malayalam",
+  "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
  },
  {
   "name": "Potta-Divine TV USA (480p)",
@@ -389,6 +396,14 @@
   "lang": "Tamil",
   "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
   "rank": 0
+ },
+ {
+  "name": "Suriyan TV (576p)",
+  "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+  "group": "Movies",
+  "lang": "Tamil",
+  "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+  "rank": 1
  },
  {
   "name": "NH Tamil Gold (1080p)",
